@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelo de Caixas</title>
+    <style>
+      /* h1 - BOX LEVEL*/
+
+      h1 {
+      
+        height: 300px;
+        width: 300px;
+        background-color: rgb(141, 87, 87);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        
+
+        border: 7px solid rgb(30, 155, 155);
+
+        color: #fff;
+        padding-top: 10px;
+        padding-right: 10px; 
+        padding-bottom: 10px;
+        padding-left: 10px;
+        
+       padding: 10px 20px;
+
+        margin-top:20px ;
+        margin-right:20px ;
+        margin-bottom:40px ;
+        margin-left: 20px;
+
+        margin: 20px 20px 40px 20px;
+
+     
+
+        
+      }
+      /* Inline */
+
+      a {
+        
+        
+        border: 2px solid orange;
+
+       padding: 4px auto 4px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="entrou" onmouseenter="entrar()">Exemplo de caixa box level</h1>
+    <p>
+      Parágrafos também são box level, mas os
+      <a id="enter" onmouseenter="entrei()" href="#">links são exemplo de caixas inline-level.</a>Vamos ver como
+      tudo isso funciona
+    </p>
+    <script>
+    
+    var en = document.getElementById('enter')
+      function entrar(){
+        var e =  document.getElementById("entrou")
+        e.innerHTML = 'BOX-LEVEL'
+        e.style.background = 'gray'
+      }
+      function entrei(){
+        en.innerHTML = 'inline-level'
+        en.style.background = 'whitesmoke'
+      }
+    </script>
+  </body>
+</html>

@@ -12,22 +12,45 @@
     table {
       width: 500px;
       border-collapse: collapse;
+      position: relative;
     }
-    td,
-    th {
+
+    td, th {
       border: 1px solid black;
       padding: 10px;
     }
 
-    thead,
-    tfoot {
-      background-color: gray;
-      color: #fff;
+    thead, tfoot {
+      background-color:#383838;
+      color: white;
+    }
+
+    thead > tr > th{
+          position: sticky;
+          top: -1px;
+          background-color: #383838;
     }
 
     .numero{
         text-align: right;
     }
+    caption{
+      font-size: 1.5em;
+      background-color: lightgray;
+      font-weight: bold;
+      padding: 10px;
+    }
+
+    /*Impar (2n-1)*/
+    tbody > tr:nth-child(odd) {
+      background-color: lightgray;
+    }
+
+    /*Par(2n)*/
+    tbody > tr:nth-child(even) {
+      background-color: rgba(168, 168, 218, 0.849);
+    }
+
   </style>
 
   <body>
@@ -43,10 +66,11 @@
     -->
 
     <table>
+      <caption>População das Unidades Federativas</caption>
       <thead>
         <tr>
-          <td>Estado</td>
-          <td>População</td>
+          <th>Estado</th>
+          <th>População</th>
         </tr>
       </thead>
 
@@ -170,9 +194,12 @@
       <tfoot>
         <tr>
           <th>Total de habitantes</th>
-          <td><strong>214 211 951</strong></td>
+          <td  class="numero"><strong>214 211 951</strong></td>
         </tr>
       </tfoot>
     </table>
-  </body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit perferendis labore aspernatur ut nostrum earum id porro? Consequatur atque, tempore animi provident aliquam nostrum illo quae corporis ratione ipsa labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis eius ea id maiores maxime veritatis tenetur, eos voluptas excepturi facere temporibus. Neque consectetur illum quos animi exercitationem ab ad voluptates. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto alias totam nisi? Culpa possimus ipsum dicta, voluptate eaque porro nesciunt et vel velit dignissimos voluptates ut rem laborum eos exercitationem. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque eos quidem voluptas officiis obcaecati architecto officia eligendi, minus possimus id nisi dicta asperiores unde quis voluptate quasi magni magnam sequi.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit perferendis labore aspernatur ut nostrum earum id porro? Consequatur atque, tempore animi provident aliquam nostrum illo quae corporis ratione ipsa labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis eius ea id maiores maxime veritatis tenetur, eos voluptas excepturi facere temporibus. Neque consectetur illum quos animi exercitationem ab ad voluptates. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto alias totam nisi? Culpa possimus ipsum dicta, voluptate eaque porro nesciunt et vel velit dignissimos voluptates ut rem laborum eos exercitationem. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque eos quidem voluptas officiis obcaecati architecto officia eligendi, minus possimus id nisi dicta asperiores unde quis voluptate quasi magni magnam sequi.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit perferendis labore aspernatur ut nostrum earum id porro? Consequatur atque, tempore animi provident aliquam nostrum illo quae corporis ratione ipsa labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis eius ea id maiores maxime veritatis tenetur, eos voluptas excepturi facere temporibus. Neque consectetur illum quos animi exercitationem ab ad voluptates. Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto alias totam nisi? Culpa possimus ipsum dicta, voluptate eaque porro nesciunt et vel velit dignissimos voluptates ut rem laborum eos exercitationem. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque eos quidem voluptas officiis obcaecati architecto officia eligendi, minus possimus id nisi dicta asperiores unde quis voluptate quasi magni magnam sequi.</p>
+    
 </html>

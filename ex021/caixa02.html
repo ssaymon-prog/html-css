@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping Tags</title>
+    <style>
+        
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: darkgray;
+        }
+        h1{
+            text-align: center;
+            font-weight: bold;
+           
+        }
+        h1:hover{
+            text-decoration: underline;
+        }
+        header{
+            background-color: whitesmoke;
+            padding: 10px;
+            margin: 10px;
+        }
+         main{
+            background-color: white;
+            padding: 10px;
+            margin: 10px;
+           border-radius: 10px 0px;
+           box-shadow: 4px 4px 9px 0px black
+        }
+        article{
+            background-color: lightgray;
+            padding: 5px;
+            transition: all ease 0.1s;
+            border-radius: 10px;
+            box-shadow: 1px 1px 1px 1px  goldenrod;
+        }
+        article:hover{
+            transition: all ease 0.1s;
+            transform: scale(1.02);
+        }
+        nav{
+            background-color: darkslategray;
+            padding: 5px;
+            box-shadow: 2px 3px 3px black
+            
+        }
+        nav > a:hover{
+          text-decoration: underline;
+        }
+        nav > a {  
+            color: #fff;
+            text-decoration: none;
+            margin-right: 30px; 
+            color: white;
+            font-weight: bold;
+        }
+        article > aside {
+            background-color: whitesmoke;
+            color: blue;
+        }
+        footer{
+            background-color: black;
+            text-align: center;
+            padding: 1px;
+            margin: 0px;
+            color: #fff;
+        }
+        #bola{
+            background-color: #fff;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            border-radius: 50%;
+             box-shadow: 0px 1px 0px 3px black;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site</h1>
+        <nav>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+            <a href="#">link</a>
+        </nav>
+    </header>
+    <main>
+        <section id="assuntos">
+            <p>Esportes Política Tecnologia</p>
+        </section>
+        <section id="noticias">
+            <article> <h2>Noticiario</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sint voluptas architecto cupiditate recusandae, at consectetur aspernatur in officia, quae vel et quasi voluptatem ex, molestiae quibusdam laboriosam quaerat placeat dignissimos.</p>
+                <aside>
+                    Artigo escrito por Jose da Silva
+                </aside>
+            </article>
+        </section>
+    </main>
+    <footer>Desenvolvido pelo Curso em Vídeo</footer>
+    <div id="bola"> </div>
+</body>
+</html>
