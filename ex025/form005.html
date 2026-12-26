@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+  </head>
+  <style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px;
+    }
+  </style>
+    <h1>Exemplo de Formulário</h1>
+
+    <form action="cadastro.php" autocomplete="on">
+      <fieldset>
+        <legend>Sexo</legend>
+        <input type="radio" name="sexo" id="isxmas" value="M" />
+        <label for="isxmas">Masculino</label> <br />
+
+        <input type="radio" name="sexo" id="isxfem" value="F"/>
+        <label for="isxfem">Feminino</label>
+        <!-- Para permitir selecionar apenas uma opção, todos os inputs devem ter o mesmo valor no atributo name. (input:radio)-->
+      </fieldset>
+
+      <fieldset>
+    
+        <legend>Esportes Favoritos</legend>
+        <input type="checkbox" name="esfut" id="iesfut" checked />
+        <label for="iesfut">Futebol</label> <br />
+        <input type="checkbox" name="esbas" id="iesbas" />
+        <label for="iesbas">Basquete</label> <br />
+        <input type="checkbox" name="esnat" id="iesnat" checked />
+        <label for="iesnat">Natação</label> <br />
+        <input type="checkbox" name="esvol" id="iesvol" />
+        <label for="iesvol">Vôlei</label> <br />
+      </fieldset>
+
+      <p>
+        <input type="submit" value="Enviar" />
+        <input type="reset" value="Resetar" />
+      </p>
+    </form>
+  </body>
+</html>
