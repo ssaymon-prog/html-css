@@ -22,8 +22,8 @@ header > h1{
     padding: 10px;
     cursor: pointer;
 }
-#burguer:hover{
-    background-color: whitesmoke ;
+#iburguer:hover{
+    background-color: rgb(233, 223, 223) ;
     color: black;
 }
 menu{
