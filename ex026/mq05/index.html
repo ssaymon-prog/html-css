@@ -6,8 +6,9 @@
     <title>Menu Responsivo</title>
    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media-query.css">
   </head>
-  <body>
+  <body onresize="MudouTamanho()">
     
     <header>
       <h1>Meu site</h1>
@@ -59,6 +60,15 @@
             itens.style.display = 'none'
         } else {
             itens.style.display = 'block'
+        }
+      }
+
+      function MudouTamanho(){
+        if (window.innerWidth >= 768){
+          inner.style.display = 'block'
+          inner.style.display = 'none'
+        } else {
+          inner.style.display = 'block'
         }
       }
     </script>
